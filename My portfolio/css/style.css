@@ -2,7 +2,7 @@
 Portfolio stylesheet — Abel Alem
 ========================================== */
 /* ---------- Base ---------- */
-/* Palette
+/* My Palette
 Primary: #2563EB
 Dark: #1E293B
 Accent: #F59E0B
@@ -99,4 +99,91 @@ h2 + p {
 }
 legend ~ label {
   font-weight: 600;
+}
+/* ---------- Forms ---------- */
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  border: 2px solid #2563eb;
+  font-family: inherit;
+  font-size: 1rem;
+}
+/* Abbreviations */
+abbr[title] {
+  cursor: help;
+  text-decoration: underline dotted;
+}
+/* All buttons */
+[class*="btn"] {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+/* ---------- Link icons ---------- */
+
+a[href^="https"]::after {
+  content: " ↗";
+}
+
+a[href^="mailto"]::before {
+  content: "✉ ";
+}
+
+a[href^="tel"]::before {
+  content: "☎ ";
+}
+
+a[download]::before {
+  content: "⬇ ";
+}
+/* ---------- Heading decorations ---------- */
+
+h2::before {
+  content: "// ";
+  color: #f59e0b;
+}
+
+h2 + p::first-line {
+  font-weight: 600;
+}
+/* ---------- Link states ---------- */
+a:link {
+  color: #2563eb;
+}
+
+a:visited {
+  color: #1e293b;
+}
+
+a:hover {
+  color: #f59e0b;
+  text-decoration: underline;
+}
+
+a:active {
+  color: #b03a2e;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+}
+
+.btn-secondary:hover {
+  background-color: #445566;
+}
+ol li:first-child {
+  font-weight: 600;
+}
+/* striped table rows */
+tbody tr:nth-child(even) {
+  background-color: #eef2f7;
+}
+.card:hover {
+  background-color: #f8fafc;
+}
+a[href$=".html"]::after {
+  content: " →";
 }
