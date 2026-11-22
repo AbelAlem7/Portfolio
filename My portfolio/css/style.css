@@ -1,5 +1,5 @@
 /* ==========================================
-Portfolio stylesheet — Abebe Kebede
+Portfolio stylesheet — Abel Alem
 ========================================== */
 /* ---------- Base ---------- */
 /* Palette
@@ -8,6 +8,9 @@ Dark: #1E293B
 Accent: #F59E0B
 Light: #F8FAFC
 */
+html {
+  font-size: 16px;
+}
 body {
   background-color: #f8fafc;
 
@@ -16,13 +19,21 @@ body {
   font-size: 1rem;
   line-height: 1.6;
 }
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: 600;
+}
 h1 {
+  font-size: 2.5rem;
   color: #2563eb;
   text-align: center;
   font-weight: 700;
   text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 h2 {
+  font-size: 1.8rem;
   color: rgb(37, 99, 235);
   text-transform: uppercase;
   letter-spacing: 2px;
@@ -30,6 +41,7 @@ h2 {
 }
 
 h3 {
+  font-size: 1.2rem;
   color: hsl(221, 83%, 53%);
 }
 
@@ -48,22 +60,43 @@ code,
 pre {
   font-family: "Courier New", monospace;
 }
-/*Palette
-Primary #1f5fa8 (blue, same as the logo)
-Dark #22313f (text)
-Accent hsl(37, 91%, 55%) (orange)
-Light #f4f6f9 (page background)
-
-*/
-html {
-  font-size: 16px;
-}
-h1 {
-  font-size: 2.5rem;
-}
-h2 {
-  font-size: 1.8rem;
-}
-h3 {
+.tagline {
+  text-align: center;
   font-size: 1.2rem;
+  color: #1e293b;
+  letter-spacing: 1px;
+}
+
+.btn {
+  background-color: #2563eb;
+  color: white;
+  font-family: inherit;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: #f59e0b;
+}
+
+.card {
+  background-color: white;
+}
+#contact {
+  background-color: #eff6ff;
+}
+nav a {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+.card > p {
+  color: #1e293b;
+}
+h2 + p {
+  font-size: 1.1rem;
+}
+legend ~ label {
+  font-weight: 600;
 }
