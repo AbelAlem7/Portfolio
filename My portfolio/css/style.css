@@ -1,46 +1,108 @@
 /* ==========================================
-Portfolio stylesheet — Abel Alem
+   Portfolio stylesheet — Abel Alem
 ========================================== */
-/* ---------- Base ---------- */
-/* My Palette
-Primary: #2563EB
-Dark: #1E293B
-Accent: #F59E0B
-Light: #F8FAFC
+
+/* ---------- My Palette ----------
+   Primary: #2563EB
+   Dark: #1E293B
+   Accent: #F59E0B
+   Light: #F8FAFC
 */
+
 /* ---------- Reset ---------- */
 * {
   box-sizing: border-box;
 }
+
 html {
   font-size: 16px;
 }
+
 body {
   margin: 0;
-
   background-color: #f8fafc;
-
   font-family: "Inter", Arial, sans-serif;
   color: #1e293b;
   font-size: 1rem;
   line-height: 1.6;
 }
+
 /* ---------- Layout ---------- */
 main {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 2rem;
 }
+
+/* ---------- Header ---------- */
 header {
   text-align: center;
   padding: 2rem 1rem;
+
+  background-image:
+    url("../images/pattern.png"), linear-gradient(135deg, #2563eb, #1e293b);
+
+  color: white;
 }
 
-footer {
-  text-align: center;
-  padding: 1.5rem 1rem;
-  margin-top: 3rem;
+header h1 {
+  color: white;
 }
+
+header .tagline {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ---------- Typography ---------- */
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #2563eb;
+  text-align: center;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: rgb(37, 99, 235);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: hsl(221, 83%, 53%);
+}
+
+.tagline {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #1e293b;
+  letter-spacing: 1px;
+}
+
+blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+mark {
+  background-color: rgba(245, 166, 35, 0.35);
+}
+
+code,
+pre {
+  font-family: "Courier New", monospace;
+}
+
 /* ---------- Images ---------- */
 #logo {
   display: block;
@@ -69,197 +131,27 @@ nav a {
   border: 2px solid #2563eb;
   border-radius: 8px;
   text-decoration: none;
-}
-
-/* ---------- Skill Labels ---------- */
-label[for^="lvl"] {
-  display: inline-block;
-  width: 8rem;
-}
-/* ---------- Sections ---------- */
-section,
-aside {
-  margin: 2rem 0;
-  padding: 1.5rem;
-}
-
-aside {
-  border-left: 6px solid #f59e0b;
-}
-
-/* ---------- Project Cards ---------- */
-.card {
-  padding: 1rem 1.5rem;
-  margin: 1rem 0;
-  border: 1px solid #d5dde8;
-  border-left: 4px solid #f59e0b;
-}
-
-.card img,
-video {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
-
-/* ---------- Embedded Content ---------- */
-iframe {
-  display: block;
-  max-width: 100%;
-}
-
-/* ---------- Buttons ---------- */
-.btn {
-  padding: 0.6rem 1.2rem;
-  margin: 0.5rem 0.25rem 0 0;
-}
-
-/* ---------- Forms ---------- */
-fieldset {
-  margin: 0 0 1rem;
-  padding: 1rem;
-  border: 2px solid #d5dde8;
-}
-
-input[type="text"],
-input[type="email"],
-input[type="number"],
-input[type="date"],
-select,
-textarea {
-  padding: 0.4rem;
-}
-h1,
-h2,
-h3 {
-  line-height: 1.2;
-  font-weight: 600;
-}
-h1 {
-  font-size: 2.5rem;
-  color: #2563eb;
-  text-align: center;
-  font-weight: 700;
-  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
-}
-h2 {
-  font-size: 1.8rem;
-  color: rgb(37, 99, 235);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-weight: 600;
-}
-
-h3 {
-  font-size: 1.2rem;
-  color: hsl(221, 83%, 53%);
-}
-
-mark {
-  background-color: rgba(245, 166, 35, 0.35);
-}
-a {
-  color: #2563eb;
-  text-decoration: none;
-}
-blockquote {
-  font-size: 1.2em;
-  font-style: italic;
-}
-code,
-pre {
-  font-family: "Courier New", monospace;
-}
-.tagline {
-  text-align: center;
-  font-size: 1.2rem;
-  color: #1e293b;
-  letter-spacing: 1px;
-}
-
-.btn {
-  background-color: #2563eb;
-  color: white;
-  font-family: inherit;
-  font-size: 1rem;
-  border: none;
-  cursor: pointer;
-}
-
-.btn-secondary {
-  background-color: #f59e0b;
-}
-
-.card {
-  background-color: white;
-}
-#contact {
-  background-color: #eff6ff;
-}
-nav a {
   font-weight: 600;
   text-transform: uppercase;
   font-size: 0.9rem;
 }
-.card > p {
-  color: #1e293b;
-}
-h2 + p {
-  font-size: 1.1rem;
-}
-legend ~ label {
-  font-weight: 600;
-}
-/* ---------- Forms ---------- */
 
-input[type="text"],
-input[type="email"],
-input[type="number"],
-input[type="date"],
-select,
-textarea {
-  border: 2px solid #2563eb;
-  font-family: inherit;
-  font-size: 1rem;
-}
-/* Abbreviations */
-abbr[title] {
-  cursor: help;
-  text-decoration: underline dotted;
-}
-/* All buttons */
-[class*="btn"] {
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-/* ---------- Link icons ---------- */
-
-a[href^="https"]::after {
-  content: " ↗";
+header nav a:link,
+header nav a:visited {
+  color: white;
+  border-color: rgba(255, 255, 255, 0.6);
 }
 
-a[href^="mailto"]::before {
-  content: "✉ ";
+header nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
 }
 
-a[href^="tel"]::before {
-  content: "☎ ";
+/* ---------- Links ---------- */
+a {
+  color: #2563eb;
+  text-decoration: none;
 }
 
-a[download]::before {
-  content: "⬇ ";
-}
-/* ---------- Heading decorations ---------- */
-
-h2::before {
-  content: "// ";
-  color: #f59e0b;
-}
-
-h2 + p::first-line {
-  font-weight: 600;
-}
-/* ---------- Link states ---------- */
 a:link {
   color: #2563eb;
 }
@@ -277,6 +169,110 @@ a:active {
   color: #b03a2e;
 }
 
+/* ---------- Link Icons ---------- */
+a[href^="https"]::after {
+  content: " ↗";
+}
+
+a[href^="mailto"]::before {
+  content: "✉ ";
+}
+
+a[href^="tel"]::before {
+  content: "☎ ";
+}
+
+a[download]::before {
+  content: "⬇ ";
+}
+
+a[href$=".html"]::after {
+  content: " →";
+}
+
+/* ---------- Heading Decorations ---------- */
+h2::before {
+  content: "// ";
+  color: #f59e0b;
+}
+
+h2 + p::first-line {
+  font-weight: 600;
+}
+
+/* ---------- Sections ---------- */
+section,
+aside {
+  margin: 2rem 0;
+  padding: 1.5rem;
+}
+
+aside {
+  border-left: 6px solid #f59e0b;
+
+  background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+
+/* ---------- Project Cards ---------- */
+.card {
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  border: 1px solid #d5dde8;
+  border-left: 4px solid #f59e0b;
+  background-color: white;
+}
+
+.card > p {
+  color: #1e293b;
+}
+
+.card:hover {
+  background-color: #f8fafc;
+}
+
+.card img {
+  opacity: 0.85;
+}
+
+.card:hover img {
+  opacity: 1;
+}
+
+/* ---------- Media ---------- */
+.card img,
+.card video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem 0.25rem 0 0;
+  background-color: #2563eb;
+  background-image: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-family: inherit;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: #f59e0b;
+}
+
+[class*="btn"] {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
 .btn:hover {
   background-color: #1e40af;
 }
@@ -284,19 +280,46 @@ a:active {
 .btn-secondary:hover {
   background-color: #445566;
 }
-ol li:first-child {
+
+header .btn {
+  background-color: #f59e0b;
+  background-image: none;
+  color: #1e293b;
+}
+
+/* ---------- Forms ---------- */
+fieldset {
+  margin: 0 0 1rem;
+  padding: 1rem;
+  border: 2px solid #d5dde8;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  padding: 0.4rem;
+  border: 2px solid #2563eb;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+label[for^="lvl"] {
+  display: inline-block;
+  width: 8rem;
+}
+
+legend ~ label {
   font-weight: 600;
 }
-/* striped table rows */
-tbody tr:nth-child(even) {
-  background-color: #eef2f7;
+
+abbr[title] {
+  cursor: help;
+  text-decoration: underline dotted;
 }
-.card:hover {
-  background-color: #f8fafc;
-}
-a[href$=".html"]::after {
-  content: " →";
-}
+
 /* ---------- Tables ---------- */
 table {
   border-collapse: collapse;
@@ -315,7 +338,45 @@ caption {
   padding: 0.5rem;
 }
 
+tbody tr:nth-child(even) {
+  background-color: #eef2f7;
+}
+
 /* ---------- Lists ---------- */
 ul ul {
   list-style-type: square;
+}
+
+ol li:first-child {
+  font-weight: 600;
+}
+
+/* ---------- Contact ---------- */
+#contact {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)),
+    url("../images/contact-bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 3rem;
+  background-color: #1e293b;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---------- Dialog Backdrop ---------- */
+dialog::backdrop {
+  background-color: rgba(11, 45, 85, 0.6);
+}
+
+/* ---------- Additional Selectors ---------- */
+h2 + p {
+  font-size: 1.1rem;
 }
