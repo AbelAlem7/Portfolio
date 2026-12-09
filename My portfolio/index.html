@@ -127,143 +127,155 @@ developer, HTML"
       </aside>
       <section id="skills">
         <h2>Skills</h2>
-        <ul>
-          <li>
-            Programming Languages
-            <ul type="square">
-              <li>Python</li>
-              <li>C++</li>
-              <li>Java</li>
-            </ul>
-          </li>
-          <li>
-            Web Development
-            <ul type="circle">
-              <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-              <li>CSS (learning)</li>
-              <li>JavaScript (next)</li>
-            </ul>
-          </li>
-          <li>
-            Soft Skills
+        <div class="skills-grid">
+          <div class="skill-box">
             <ul>
-              <li>Teamwork</li>
-              <li>Presenting</li>
+              <li>
+                Programming Languages
+                <ul type="square">
+                  <li>Python</li>
+                  <li>C++</li>
+                  <li>Java</li>
+                </ul>
+              </li>
+              <li>
+                Web Development
+                <ul type="circle">
+                  <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                  <li>CSS (learning)</li>
+                  <li>JavaScript (next)</li>
+                </ul>
+              </li>
+              <li>
+                Soft Skills
+                <ul>
+                  <li>Teamwork</li>
+                  <li>Presenting</li>
+                </ul>
+              </li>
             </ul>
-          </li>
-        </ul>
-        <h3>Skill Levels</h3>
+          </div>
+          <div class="skill-box">
+            <h3>Skill Levels</h3>
 
-        <p class="skill-row">
-          <label for="lvl-html"
-            ><abbr title="HyperText Markup Language">HTML</abbr></label
-          >
-          <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-        </p>
+            <p class="skill-row">
+              <label for="lvl-html"
+                ><abbr title="HyperText Markup Language">HTML</abbr></label
+              >
+              <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
 
-        <p class="skill-row">
-          <label for="lvl-python">Python</label>
-          <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-        </p>
+            <p class="skill-row">
+              <label for="lvl-python">Python</label>
+              <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
 
-        <p class="skill-row">
-          <label for="lvl-js">JavaScript</label>
-          <meter
-            id="lvl-js"
-            value="0.2"
-            min="0"
-            max="1"
-            low="0.3"
-            high="0.7"
-            optimum="1"
-          >
-            20%
-          </meter>
-        </p>
-        <p class="skill-row">
-          <label for="lvl-cpp">C++</label>
-          <meter id="lvl-cpp" value="0.7" min="0" max="1">70%</meter>
-        </p>
-        <h3>My Skill Chart</h3>
-        <canvas id="skillChart" width="370" height="150">
-          A chart showing my skill levels
-        </canvas>
-        <h3>My Learning Roadmap</h3>
-        <ol type="1">
-          <li>HTML structure and content</li>
-          <li>CSS layout and design</li>
-          <li>JavaScript and the DOM</li>
-          <li>PHP and databases</li>
-          <li>Deploy my portfolio online</li>
-        </ol>
-        <h3>Tools I Use</h3>
-        <dl>
-          <dt>VS Code</dt>
-          <dd>The code editor I use for every lab.</dd>
-          <dt>Chrome DevTools</dt>
-          <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-          <dt>Git and GitHub</dt>
-          <dd>Saves versions of my code and shares my projects online.</dd>
-        </dl>
+            <p class="skill-row">
+              <label for="lvl-js">JavaScript</label>
+              <meter
+                id="lvl-js"
+                value="0.2"
+                min="0"
+                max="1"
+                low="0.3"
+                high="0.7"
+                optimum="1"
+              >
+                20%
+              </meter>
+            </p>
+            <p class="skill-row">
+              <label for="lvl-cpp">C++</label>
+              <meter id="lvl-cpp" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <h3>My Skill Chart</h3>
+            <canvas id="skillChart" width="370" height="150">
+              A chart showing my skill levels
+            </canvas>
+          </div>
+          <div class="skill-box">
+            <h3>My Learning Roadmap</h3>
+            <ol type="1">
+              <li>HTML structure and content</li>
+              <li>CSS layout and design</li>
+              <li>JavaScript and the DOM</li>
+              <li>PHP and databases</li>
+              <li>Deploy my portfolio online</li>
+            </ol>
+          </div>
+          <div class="skill-box">
+            <h3>Tools I Use</h3>
+            <dl>
+              <dt>VS Code</dt>
+              <dd>The code editor I use for every lab.</dd>
+              <dt>Chrome DevTools</dt>
+              <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+              <dt>Git and GitHub</dt>
+              <dd>Saves versions of my code and shares my projects online.</dd>
+            </dl>
+          </div>
+        </div>
       </section>
       <section id="projects">
         <h2>Projects</h2>
-        <article class="card">
-          <h3>Simple Calculator</h3>
-          <img
-            src="images/project-calculator.png"
-            alt="Screenshot of the calculator showing 12 + 30 = 42"
-            width="400"
-            height="250"
-          />
-          <p>A program that performs basic arithmetic operations.</p>
-        </article>
-        <article class="card">
-          <h3>
-            Library Management System
-            <span class="badge">New</span>
-          </h3>
+        <div class="project-grid">
+          <article class="card">
+            <h3>Simple Calculator</h3>
+            <img
+              src="images/project-calculator.png"
+              alt="Screenshot of the calculator showing 12 + 30 = 42"
+              width="400"
+              height="250"
+            />
+            <p>A program that performs basic arithmetic operations.</p>
+          </article>
+          <article class="card">
+            <h3>
+              Library Management System
+              <span class="badge">New</span>
+            </h3>
 
-          <img
-            src="images/project-library.png"
-            alt="Screenshot of library Management"
-            width="400"
-            height="250"
-          />
-          <p>A system for managing books and borrowing records.</p>
-        </article>
-        <article class="card">
-          <h3>Personal Portfolio Website</h3>
-          <p>A website that introduces me and showcases my projects.</p>
-        </article>
-        <article class="card">
-          <h3>Electronic Voting System</h3>
-          <p>
-            A project designed to manage voter registration and electronic
-            voting.
-          </p>
-        </article>
-        <article>
-          <h3>My First Program</h3>
-          <p>
-            One of my first programming exercises was printing a message in
-            Python.
-          </p>
+            <img
+              src="images/project-library.png"
+              alt="Screenshot of library Management"
+              width="400"
+              height="250"
+            />
+            <p>A system for managing books and borrowing records.</p>
+          </article>
+          <article class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>A website that introduces me and showcases my projects.</p>
+          </article>
+          <article class="card">
+            <h3>Electronic Voting System</h3>
+            <p>
+              A project designed to manage voter registration and electronic
+              voting.
+            </p>
+          </article>
+          <article class="card">
+            <h3>My First Program</h3>
+            <p>
+              One of my first programming exercises was printing a message in
+              Python.
+            </p>
 
-          <pre><code>for i in range(3):
+            <pre><code>for i in range(3):
     print("Hello", i) # this loop prints a greeting three times, once for each value of i
 </code></pre>
 
-          <p>Here is a simple C++ program:</p>
+            <p>Here is a simple C++ program:</p>
 
-          <pre><code>#include &lt;iostream&gt;
+            <pre><code>#include &lt;iostream&gt;
 using namespace std;
 
 int main() {
     cout &lt;&lt; "Hello, World!" &lt;&lt; endl;
     return 0;
 }</code></pre>
-        </article>
+          </article>
+        </div>
         <p><a href="projects.html">See all my projects →</a></p>
       </section>
 
