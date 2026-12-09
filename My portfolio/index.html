@@ -24,7 +24,7 @@ developer, HTML"
     <link rel="icon" type="image/png" href="images/favicon.png" />
   </head>
   <body>
-    <header>
+    <header id="top">
       <canvas id="logo" width="120" height="120"> Abel Alem logo </canvas>
       <h1>Abel Alem</h1>
 
@@ -65,14 +65,13 @@ developer, HTML"
           Close
         </button>
       </dialog>
-      <nav>
-        <a href="#about">About</a> | <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> | <a href="#education">Education</a> |
-        <a href="#contact">Contact</a> |
-        <a href="projects.html">All Projects</a>
-      </nav>
     </header>
-
+    <nav>
+      <a href="#about">About</a> | <a href="#skills">Skills</a> |
+      <a href="#projects">Projects</a> | <a href="#education">Education</a> |
+      <a href="#contact">Contact</a> |
+      <a href="projects.html">All Projects</a>
+    </nav>
     <main>
       <section id="about">
         <h2>About Me</h2>
@@ -219,7 +218,10 @@ developer, HTML"
           <p>A program that performs basic arithmetic operations.</p>
         </article>
         <article class="card">
-          <h3>Library Management System</h3>
+          <h3>
+            Library Management System
+            <span class="badge">New</span>
+          </h3>
 
           <img
             src="images/project-library.png"
@@ -573,5 +575,6 @@ int main() {
       chartCtx.fillRect(290, 130 - 70, 50, 70);
       chartCtx.fillText("C++", 315, 145);
     </script>
+    <a href="#top" class="back-to-top">↑ Top</a>
   </body>
 </html>
